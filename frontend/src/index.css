@@ -1,0 +1,103 @@
+/* Tailwind base, components, utilities */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------------------- Custom styles ---------------------- */
+
+/* Body background and text for dark mode */
+body {
+  @apply bg-white text-gray-800 dark:bg-gray-900 dark:text-gray-100;
+}
+/* Card container */
+.app {
+  @apply min-h-screen flex items-center justify-center p-4 bg-gray-100 dark:bg-gray-900;
+}
+
+.card {
+  @apply w-full max-w-xl bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-6 flex flex-col gap-4;
+}
+
+/* Header section */
+.header {
+  @apply flex justify-between items-center mb-4;
+}
+
+.title {
+  @apply flex items-center gap-4;
+}
+
+.logo {
+  @apply font-bold text-xl w-10 h-10 flex items-center justify-center rounded-full bg-blue-500 text-white;
+}
+
+.sub {
+  @apply text-gray-500 dark:text-gray-300 text-sm;
+}
+
+/* Controls */
+.controls {
+  @apply flex items-center gap-2;
+}
+
+.icon-btn {
+  @apply p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors;
+}
+
+.icon-btn.ghost {
+  @apply bg-transparent border border-gray-300 dark:border-gray-600;
+}
+
+/* Input row */
+.input-row {
+  @apply flex gap-2 mb-2;
+}
+
+.input {
+  @apply flex-1 p-2 border border-gray-300 dark:border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400 dark:focus:ring-blue-500;
+
+  /* Explicitly set text color for dark mode */
+  @apply text-gray-800 dark:text-gray-100;
+  background-color: white; /* light mode */
+  @apply dark:bg-gray-700; /* dark mode background */
+}
+.btn {
+  @apply px-4 py-2 bg-blue-500 hover:bg-blue-600 text-white rounded-md transition-colors;
+}
+
+/* Task list */
+.task-list {
+  @apply flex flex-col gap-2;
+}
+
+/* Filters */
+.filters {
+  @apply flex gap-2;
+}
+
+.filter-btn {
+  @apply px-3 py-1 rounded-md border border-gray-300 dark:border-gray-600 text-sm text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors;
+}
+
+.filter-btn.active {
+  @apply bg-blue-500 text-white border-transparent;
+}
+
+/* Footer */
+.footer {
+  @apply flex justify-between items-center mt-4 text-sm text-gray-500 dark:text-gray-300;
+}
+
+/* Delete button */
+button.delete-icon {
+  @apply text-red-600 dark:text-red-400 hover:text-red-800 dark:hover:text-red-300 transition-colors;
+}
+.input::placeholder {
+  @apply text-gray-400 dark:text-gray-300;
+}
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .card {
+    @apply p-4;
+  }
+}

@@ -1,0 +1,9 @@
+# keep Docker context small
+frontend/node_modules
+frontend/dist
+**/.git
+**/.vscode
+**/.DS_Store
+*.log
+.env
+# DO NOT ignore backend
